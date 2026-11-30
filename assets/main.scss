@@ -3,3 +3,16 @@
 ---
 
 @import 'modern-resume-theme';
+
+// Phones: the theme justifies all body text, which leaves wide gaps between
+// words on a narrow screen (worst in the publication list). Left-align there.
+@media screen and (max-width: 767px) {
+  p, ul { text-align: left; }
+}
+
+// Highlighted research interests that wrap across lines keep their padding
+// and rounded corners on each piece instead of colliding with the next line.
+mark {
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
